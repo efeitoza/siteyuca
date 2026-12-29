@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/aquitemvolta",
+      "destination": "/aquitemvolta/index.html"
+    }
+  ]
+}
